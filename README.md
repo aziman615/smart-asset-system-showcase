@@ -11,6 +11,12 @@ A web-based asset management system that brings inventory, departmental dashboar
 - Includes service reports, support analytics, activity logs and permission-based access.
 - Offers responsive navigation, light and dark themes, and customizable tables.
 
+## Example interface
+
+The image below is an AI-generated illustration inspired by the application. All names and figures are fictional; it is not a screenshot of a live system.
+
+![Illustrative asset overview with fictional demo data](images/asset-overview-demo.png)
+
 ## Technology
 
 | Area | Technology |
