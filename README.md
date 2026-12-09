@@ -13,9 +13,11 @@ A web-based asset management system that brings inventory, departmental dashboar
 
 ## Example interface
 
-The image below is an AI-generated illustration inspired by the application. All names and figures are fictional; it is not a screenshot of a live system.
+The images below are AI-generated illustrations inspired by the application. All names and figures are fictional; they are not screenshots of a live system.
 
 ![Illustrative asset overview with fictional demo data](images/asset-overview-demo.png)
+
+![Illustrative hardware list with fictional demo data](images/hardware-demo.png)
 
 ## Technology
 
